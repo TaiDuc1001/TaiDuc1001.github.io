@@ -10,9 +10,12 @@
   {% assign avatar_url = 'https://github.com/' | append: include.username | append: '.png?size=160' %}
 {% endif %}
 
+{% assign username_normalized = include.username | downcase %}
+{% assign github_username_normalized = site.github_username | downcase %}
+
 <div class="repo repo--user p-2">
   <a
-    class="repo-card repo-card--user{% if include.username == site.github_username %} repo-card--self{% endif %}"
+    class="repo-card repo-card--user{% if username_normalized == github_username_normalized or username_normalized == 'aita-lab' %} repo-card--self{% endif %}"
     href="{{ profile_url }}"
     target="_blank"
     rel="noopener noreferrer"
