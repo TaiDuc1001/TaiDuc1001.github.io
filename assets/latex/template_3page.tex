@@ -56,7 +56,7 @@ keywords={J}
 % ========================================================
 
 \documentclass[11pt]{article} % Choose the document class and font size
-\usepackage[margin=1in]{geometry} % Page layout settings
+\usepackage[top=0.6in, bottom=0.65in, left=0.75in, right=0.75in]{geometry} % Page layout settings
 
 % Set the citation style
 \usepackage[
@@ -113,9 +113,7 @@ keywords={J}
 \newcommand{\mytitle}[4]{
   \begin{center}
     \Large\textbf{#1}\normalsize \\ % Name in large bold font
-    \href{mailto:#2}{#2} \\ % Email with mailto: link
-    \href{https://#3}{#3} \\ % Website with link
-    #4 % Address
+    \href{mailto:#2}{#2} $\cdot$ \href{https://#3}{#3} $\cdot$ #4
   \end{center}
 }
 %%% ----------------------------- %%%
