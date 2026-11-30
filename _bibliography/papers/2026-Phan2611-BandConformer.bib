@@ -1,0 +1,17 @@
+@INPROCEEDINGS{Phan2611:BandConformer,
+  AUTHOR={Duc Tai Phan and Tri Nguyen Thai and Duc Nguyen Huu Dang and Khoa Minh Nguyen and Duc Ngoc Minh Dang},
+  TITLE={{BandConformer:} Multi-Band Tokenization with Contrastive Regularization for {EEG} Decoding},
+  BOOKTITLE={1st EAI FPT International Conference on Intelligent Systems and Advanced Technologies (EAI FISAT 2026)},
+  booktitle_url={https://fisat.eai-conferences.org/},
+  ADDRESS={Ho Chi Minh City, Vietnam},
+  DAYS=25,
+  MONTH=nov,
+  YEAR=2026,
+  abbr={FISAT'26},
+  preview={BandConformer.png},
+  code={https://github.com/TaiDuc1001/BandConformer},
+  KEYWORDS={Conformer, Multi-band Representation Learning, Supervised Contrastive Learning, EEG Decoding},
+  selected={true},
+  bibtex_show={true},
+  ABSTRACT={Electroencephalography (EEG) decoding remains challenging because EEG signals are noisy, non-stationary, and highly variable across subjects and recording sessions. This paper proposes BandConformer, a compact architecture that combines multi-band tokenization with supervised contrastive regularization. A fixed filter bank separates each trial into complementary frequency ranges, which are processed by band-specific spatial projections and a shared depthwise temporal convolution before lightweight Transformer encoding. During training, the contrastive objective promotes within-class compactness and between-class separation, while its projection head is removed at inference. Experiments on seven public datasets covering motor imagery (MI), seizure detection, and steady-state visual evoked potential (SSVEP) classification show that BandConformer outperforms DBConformer across all three tasks. It improves average MI accuracy by 0.20-0.61 percentage points under chronological-order, five-fold cross-validation, and leave-one-subject-out evaluation; seizure detection metrics by 0.27-6.77 points, and SSVEP accuracy by 1.72 points, while generally reducing variation across random seeds. BandConformer also reduces trainable parameters, computational cost, and inference latency by 50.72\%, 35.51\%, and 24.07\%, respectively. These results show that BandConformer provides a strong balance between decoding performance, stability, and computational efficiency across EEG tasks.}
+}

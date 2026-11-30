@@ -1,0 +1,17 @@
+@INPROCEEDINGS{Nguyen2611:RACEC,
+  AUTHOR={Lam Phuong Nguyen and Duc Tai Phan and Tri Nguyen Thai and Duc Ngoc Minh Dang},
+  TITLE={Redundancy-Aware Within-Cluster Selection for Active Learning with Vision-Language Models},
+  BOOKTITLE={The 1st International Conference on Electrical, Electronics and Intelligent Systems (ICEEIS 2026)},
+  booktitle_url={https://iceeis2026.hcmute.edu.vn/},
+  ADDRESS={Ho Chi Minh City, Vietnam},
+  DAYS=26,
+  MONTH=nov,
+  YEAR=2026,
+  abbr={ICEEIS'26},
+  preview={RACEC.png},
+  code={https://github.com/Lamn17/RA-CEC},
+  KEYWORDS={Active learning, vision-language models, prompt learning},
+  selected={false},
+  bibtex_show={true},
+  ABSTRACT={Vision-language models (VLMs) can classify images with text prompts, but adaptation to a new domain still needs labeled examples. Active learning (AL) can reduce the number of labels required. Methods that use uncertainty may select outliers or repeated examples, while diversity methods may overlook uncertainty. Calibrated Entropy-weighted Clustering (CEC) combines calibrated entropy with uncertainty from nearby examples to weight clusters, then selects the sample nearest to each center. This final step does not account for similarity to labeled samples or to other samples chosen in the same round. We propose Redundancy-Aware CEC (RA-CEC), which keeps CEC's procedure but replaces its final selection step with a greedy score for informativeness, cluster representation, and novelty. It adds no learnable acquisition parameters or dataset-specific weights. We test six datasets with CLIP ViT-B/16 and CoOp at total label budgets of 1\%, 2\%, and 5\%, plus three-dataset tests with MaPLe and MobileCLIP-S0. From the displayed average rows, RA-CEC exceeds CEC by 0.6, 0.9, and 0.7 points with CoOp and 1.1, 1.5, and 1.6 points with MaPLe. With MobileCLIP-S0, it is 1.2 points lower at 1\%, but 0.6 and 1.0 points higher at 2\% and 5\%. Ablations show that novelty lowers measured batch similarity, while representativeness has the largest effect on accuracy. Overall, RA-CEC yields modest gains in some settings, with effects that vary by method and budget, and adds no learnable acquisition parameters.}
+}

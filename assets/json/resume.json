@@ -56,6 +56,30 @@
   ],
   "publications": [
     {
+      "citationKey": "Phan2611:BandConformer",
+      "name": "BandConformer: Multi-Band Tokenization with Contrastive Regularization for EEG Decoding",
+      "publisher": "1st EAI FPT International Conference on Intelligent Systems and Advanced Technologies (EAI FISAT 2026)",
+      "releaseDate": "2026-11",
+      "url": "https://fisat.eai-conferences.org/",
+      "booktitle_url": "https://fisat.eai-conferences.org/"
+    },
+    {
+      "citationKey": "Nguyen2611:PSRB",
+      "name": "PSRB: Prefix-Derived Structural Relative Bias for CoMER-Based Handwritten Mathematical Expression Recognition",
+      "publisher": "1st EAI FPT International Conference on Intelligent Systems and Advanced Technologies (EAI FISAT 2026)",
+      "releaseDate": "2026-11",
+      "url": "https://fisat.eai-conferences.org/",
+      "booktitle_url": "https://fisat.eai-conferences.org/"
+    },
+    {
+      "citationKey": "Nguyen2611:RACEC",
+      "name": "Redundancy-Aware Within-Cluster Selection for Active Learning with Vision-Language Models",
+      "publisher": "The 1st International Conference on Electrical, Electronics and Intelligent Systems (ICEEIS 2026)",
+      "releaseDate": "2026-11",
+      "url": "https://iceeis2026.hcmute.edu.vn/",
+      "booktitle_url": "https://iceeis2026.hcmute.edu.vn/"
+    },
+    {
       "citationKey": "Nguy2610:Audio",
       "name": "Audio-Guided Repair Gate for ASR-Robust Speech Emotion Recognition",
       "publisher": "2026 International Conference on Advanced Technologies for Communications (ATC'26)",
@@ -84,7 +108,7 @@
       "name": "CorrTie: Correction-aware Tie-breaking for Active Learning with Vision-Language Models",
       "publisher": "The 10th APWeb-WAIM Joint International Conference on Web and Big Data (APWeb-WAIM 2026)",
       "releaseDate": "2026-09",
-      "url": "https://conferences.sigappfr.org/apweb2026/",
+      "url": "https://doi.org/10.1007/978-981-92-5699-0_26",
       "booktitle_url": "https://conferences.sigappfr.org/apweb2026/"
     },
     {
@@ -92,7 +116,7 @@
       "name": "LexiChem: Shared-Latent Alignment for Faithful Text-to-Molecule Generation in SELFIES Space",
       "publisher": "The 10th APWeb-WAIM Joint International Conference on Web and Big Data (APWeb-WAIM 2026)",
       "releaseDate": "2026-09",
-      "url": "https://conferences.sigappfr.org/apweb2026/",
+      "url": "https://doi.org/10.1007/978-981-92-5696-9_3",
       "booktitle_url": "https://conferences.sigappfr.org/apweb2026/"
     },
     {

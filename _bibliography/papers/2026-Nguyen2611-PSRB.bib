@@ -1,0 +1,17 @@
+@INPROCEEDINGS{Nguyen2611:PSRB,
+  AUTHOR={Khoa Minh Nguyen and Nam Van Hai Phan and Thanh Trung Nguyen and Duc Tai Phan and Thanh Trung Pham and Phuong-Nam Tran and Duc Ngoc Minh Dang},
+  TITLE={{PSRB:} Prefix-Derived Structural Relative Bias for {CoMER-Based} Handwritten Mathematical Expression Recognition},
+  BOOKTITLE={1st EAI FPT International Conference on Intelligent Systems and Advanced Technologies (EAI FISAT 2026)},
+  booktitle_url={https://fisat.eai-conferences.org/},
+  ADDRESS={Ho Chi Minh City, Vietnam},
+  DAYS=25,
+  MONTH=nov,
+  YEAR=2026,
+  abbr={FISAT'26},
+  preview={PSBR.png},
+  code={https://github.com/Purin1410/PSRB},
+  KEYWORDS={Handwritten mathematical expression recognition, Structural attention bias, Relative position bias, Autoregressive decoding, Transformer decoder, Expression structure, LaTeX, CoMER},
+  selected={false},
+  bibtex_show={true},
+  ABSTRACT={Handwritten mathematical expression recognition maps an image to linear markup such as LaTeX, yet that linear form hides a hierarchy: superscripts, subscripts, numerators, and denominators group tokens in ways that sequence distance cannot express. Existing structural methods account for this hierarchy by replacing the output representation, as tree decoders do, or by adding auxiliary structural targets that require extra supervision. We ask whether a conventional decoder can instead recover useful relations from the text it has already generated, and propose Prefix-Derived Structural Relative Bias (PSRB). A deterministic tracker parses each left-to-right prefix into an approximate context hierarchy, and ordered pairs of context paths index a table containing one learned scalar per attention head, which is added to CoMER's masked self-attention logits. Each hypothesis reconstructs its relations from its own committed prefix, so PSRB requires no annotation beyond the LaTeX target and otherwise leaves CoMER unchanged, adding only 3,200 zero-initialized scalars. Across five seeds, PSRB achieves exact expression recognition rates (ExpRate) of 63.01\%, 61.72\%, and 63.97\% on CROHME 2014, 2016, and 2019, respectively, outperforming the CoMER baseline by 1.00 to 3.68 percentage points. On HME100K, PSRB achieves an ExpRate of 69.00\%. The construction is applicable to any autoregressive decoder whose target representation carries latent structure.}
+}
