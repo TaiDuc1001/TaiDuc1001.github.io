@@ -369,10 +369,12 @@ def build_inline_ref_bib(publications)
     lines << "@#{publication[:type]}{#{publication[:key]},"
     lines << "  title = {#{publication[:title]}},"
 
+    accepted_suffix = publication[:url].to_s.empty? ? " (Accepted)" : ""
+
     if publication[:type] == "article"
-      lines << "  journal = {#{publication[:journal]}}," unless publication[:journal].to_s.empty?
+      lines << "  journal = {#{publication[:journal]}#{accepted_suffix}}," unless publication[:journal].to_s.empty?
     else
-      lines << "  booktitle = {#{publication[:booktitle]}}," unless publication[:booktitle].to_s.empty?
+      lines << "  booktitle = {#{publication[:booktitle]}#{accepted_suffix}}," unless publication[:booktitle].to_s.empty?
     end
 
     lines << "  year = {#{publication[:year]}},"
