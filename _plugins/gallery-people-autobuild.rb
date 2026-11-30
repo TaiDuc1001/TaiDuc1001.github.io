@@ -2,11 +2,11 @@
 
 module GalleryPeopleAutobuild
   GALLERY_SOURCE_RELATIVE_PATH = "_pages/gallery"
-  PEOPLE_SOURCE_RELATIVE_PATH = "_pages/people"
+  PEOPLE_SOURCE_RELATIVE_PATH = "_pages/mentor"
   GALLERY_OUTPUT_RELATIVE_PATH = "_pages/gallery.md"
-  PEOPLE_OUTPUT_RELATIVE_PATH = "_pages/people.md"
+  PEOPLE_OUTPUT_RELATIVE_PATH = "_pages/mentor.md"
   GALLERY_SCRIPT_RELATIVE_PATH = "bin/generate_gallery_page.rb"
-  PEOPLE_SCRIPT_RELATIVE_PATH = "bin/generate_people_page.rb"
+  PEOPLE_SCRIPT_RELATIVE_PATH = "bin/generate_mentor_page.rb"
 
   def self.run_generator(script_path, source_path, output_path, label)
     return unless File.exist?(script_path)
@@ -32,7 +32,7 @@ module GalleryPeopleAutobuild
       File.join(root, PEOPLE_SCRIPT_RELATIVE_PATH),
       File.join(root, PEOPLE_SOURCE_RELATIVE_PATH),
       File.join(root, PEOPLE_OUTPUT_RELATIVE_PATH),
-      "_pages/people.md"
+      "_pages/mentor.md"
     )
   end
 end

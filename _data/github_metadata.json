@@ -1,35 +1,15 @@
 {
-  "generated_at": "2026-10-03T12:15:40Z",
+  "generated_at": "2026-11-30T14:53:28Z",
   "users": [
     {
       "login": "aita-lab",
       "name": null,
       "bio": null,
       "company": null,
-      "followers": 9,
+      "followers": 12,
       "public_repos": 15,
       "html_url": "https://github.com/aita-lab",
       "avatar_url": "https://avatars.githubusercontent.com/u/176905190?v=4"
-    },
-    {
-      "login": "Lamn17",
-      "name": null,
-      "bio": null,
-      "company": null,
-      "followers": 0,
-      "public_repos": 6,
-      "html_url": "https://github.com/Lamn17",
-      "avatar_url": "https://avatars.githubusercontent.com/u/205649014?v=4"
-    },
-    {
-      "login": "nhut-ngnn",
-      "name": "Nhut Minh Nguyen",
-      "bio": null,
-      "company": "FPT University",
-      "followers": 14,
-      "public_repos": 31,
-      "html_url": "https://github.com/nhut-ngnn",
-      "avatar_url": "https://avatars.githubusercontent.com/u/138198155?v=4"
     },
     {
       "login": "TaiDuc1001",
@@ -40,6 +20,36 @@
       "public_repos": 44,
       "html_url": "https://github.com/TaiDuc1001",
       "avatar_url": "https://avatars.githubusercontent.com/u/89329066?v=4"
+    },
+    {
+      "login": "Lamn17",
+      "name": "Lamn17",
+      "bio": null,
+      "company": null,
+      "followers": 0,
+      "public_repos": 9,
+      "html_url": "https://github.com/Lamn17",
+      "avatar_url": "https://avatars.githubusercontent.com/u/205649014?v=4"
+    },
+    {
+      "login": "nhut-ngnn",
+      "name": "Nhut Minh Nguyen",
+      "bio": null,
+      "company": "FPT University",
+      "followers": 16,
+      "public_repos": 31,
+      "html_url": "https://github.com/nhut-ngnn",
+      "avatar_url": "https://avatars.githubusercontent.com/u/138198155?v=4"
+    },
+    {
+      "login": "Purin1410",
+      "name": "Khoa Nguyen",
+      "bio": null,
+      "company": null,
+      "followers": 3,
+      "public_repos": 18,
+      "html_url": "https://github.com/Purin1410",
+      "avatar_url": "https://avatars.githubusercontent.com/u/172035883?v=4"
     }
   ],
   "repositories": [
@@ -54,44 +64,24 @@
       "html_url": "https://github.com/aita-lab/FDAL"
     },
     {
-      "full_name": "Lamn17/DVAL",
-      "name": "DVAL",
-      "owner": "Lamn17",
-      "description": "[ATC'26] DVAL: Detector and Vision-language active learning for traffic sign detection - Lam Phuong Nguyen, Duc Tai Phan, Duc-Hieu Hoang, Tri Nguyen Thai, Cuong Tuan Nguyen, and Duc Ngoc Minh Dang",
+      "full_name": "TaiDuc1001/BandConformer",
+      "name": "BandConformer",
+      "owner": "TaiDuc1001",
+      "description": "Official implementation of \"BandConformer: Multi-Band Tokenization with Contrastive Regularization for Motor Imagery EEG Decoding\"",
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "html_url": "https://github.com/Lamn17/DVAL"
+      "html_url": "https://github.com/TaiDuc1001/BandConformer"
     },
     {
-      "full_name": "nhut-ngnn/AURORA",
-      "name": "AURORA",
-      "owner": "nhut-ngnn",
-      "description": "[ATC'26] - \"Audio-Guided Repair Gate for ASR-Robust Speech Emotion Recognition\" - Nhut Minh Nguyen, Duc Tai Phan, Duc Nguyen Huu Dang, Thu Ky Nguyen, and Duc Ngoc Minh Dang",
+      "full_name": "TaiDuc1001/R3-CEC",
+      "name": "R3-CEC",
+      "owner": "TaiDuc1001",
+      "description": "Official implementation of Three-Rank Calibrated Entropy-Weighted Clustering for Active Learning with Vision-Language Models",
       "language": "Python",
-      "stargazers_count": 2,
-      "forks_count": 2,
-      "html_url": "https://github.com/nhut-ngnn/AURORA"
-    },
-    {
-      "full_name": "nhut-ngnn/CemoBAM",
-      "name": "CemoBAM",
-      "owner": "nhut-ngnn",
-      "description": "[APNOMS'25] - \"CemoBAM: Advancing Multimodal Emotion Recognition through Heterogeneous Graph Networks and Cross-Modal Attention Mechanisms\" by Nhut Minh Nguyen, Thu Thuy Le, Trung Thanh Nguyen, Tai Duc Phan, Anh Khoa Tran, and Duc Ngoc Minh Dang",
-      "language": "Python",
-      "stargazers_count": 9,
-      "forks_count": 1,
-      "html_url": "https://github.com/nhut-ngnn/CemoBAM"
-    },
-    {
-      "full_name": "nhut-ngnn/GloMER",
-      "name": "GloMER",
-      "owner": "nhut-ngnn",
-      "description": "[MEDES'25] - \"GloMER: Towards Robust Multimodal Emotion Recognition via Gated Fusion and Contrastive Learning\" - Nhut Minh Nguyen, Duc Tai Phan, Duc Ngoc Minh Dang.",
-      "language": "Python",
-      "stargazers_count": 4,
+      "stargazers_count": 0,
       "forks_count": 0,
-      "html_url": "https://github.com/nhut-ngnn/GloMER"
+      "html_url": "https://github.com/TaiDuc1001/R3-CEC"
     },
     {
       "full_name": "TaiDuc1001/CorrTie",
@@ -114,14 +104,64 @@
       "html_url": "https://github.com/TaiDuc1001/DAAL"
     },
     {
-      "full_name": "TaiDuc1001/R3-CEC",
-      "name": "R3-CEC",
-      "owner": "TaiDuc1001",
-      "description": "Official implementation of Three-Rank Calibrated Entropy-Weighted Clustering for Active Learning with Vision-Language Models",
+      "full_name": "Lamn17/RA-CEC",
+      "name": "RA-CEC",
+      "owner": "Lamn17",
+      "description": "[ICEEIS'26] Redundancy-Aware Calibrated Entropy-Weighted Clustering for Active Learning with Vision-Language Models -Lam Phuong Nguyen, Duc Tai Phan, Tri Nguyen Thai, and Duc Ngoc Minh Dang",
       "language": "Python",
       "stargazers_count": 0,
       "forks_count": 0,
-      "html_url": "https://github.com/TaiDuc1001/R3-CEC"
+      "html_url": "https://github.com/Lamn17/RA-CEC"
+    },
+    {
+      "full_name": "Purin1410/PSRB",
+      "name": "PSRB",
+      "owner": "Purin1410",
+      "description": "Will in process",
+      "language": null,
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "html_url": "https://github.com/Purin1410/PSRB"
+    },
+    {
+      "full_name": "Lamn17/DVAL",
+      "name": "DVAL",
+      "owner": "Lamn17",
+      "description": "[ATC'26] DVAL: Detector and Vision-language active learning for traffic sign detection - Lam Phuong Nguyen, Duc Tai Phan, Duc-Hieu Hoang, Tri Nguyen Thai, Cuong Tuan Nguyen, and Duc Ngoc Minh Dang",
+      "language": "Python",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "html_url": "https://github.com/Lamn17/DVAL"
+    },
+    {
+      "full_name": "nhut-ngnn/AURORA",
+      "name": "AURORA",
+      "owner": "nhut-ngnn",
+      "description": "[ATC'26] - \"Audio-Guided Repair Gate for ASR-Robust Speech Emotion Recognition\" - Nhut Minh Nguyen, Duc Tai Phan, Duc Nguyen Huu Dang, Thu Ky Nguyen, and Duc Ngoc Minh Dang",
+      "language": "Python",
+      "stargazers_count": 2,
+      "forks_count": 2,
+      "html_url": "https://github.com/nhut-ngnn/AURORA"
+    },
+    {
+      "full_name": "nhut-ngnn/GloMER",
+      "name": "GloMER",
+      "owner": "nhut-ngnn",
+      "description": "[MEDES'25] - \"GloMER: Towards Robust Multimodal Emotion Recognition via Gated Fusion and Contrastive Learning\" - Nhut Minh Nguyen, Duc Tai Phan, Duc Ngoc Minh Dang.",
+      "language": "Python",
+      "stargazers_count": 4,
+      "forks_count": 0,
+      "html_url": "https://github.com/nhut-ngnn/GloMER"
+    },
+    {
+      "full_name": "nhut-ngnn/CemoBAM",
+      "name": "CemoBAM",
+      "owner": "nhut-ngnn",
+      "description": "[APNOMS'25] - \"CemoBAM: Advancing Multimodal Emotion Recognition through Heterogeneous Graph Networks and Cross-Modal Attention Mechanisms\" by Nhut Minh Nguyen, Thu Thuy Le, Trung Thanh Nguyen, Tai Duc Phan, Anh Khoa Tran, and Duc Ngoc Minh Dang",
+      "language": "Python",
+      "stargazers_count": 10,
+      "forks_count": 1,
+      "html_url": "https://github.com/nhut-ngnn/CemoBAM"
     }
   ]
 }

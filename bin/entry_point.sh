@@ -5,12 +5,12 @@ BIB_SOURCE_DIR=_bibliography/papers
 RESUME_TEMPLATE_FILE=assets/json/resume.template.json
 REPOSITORIES_TEMPLATE_FILE=_pages/repositories.template.md
 GALLERY_SOURCE_DIR=_pages/gallery
-PEOPLE_SOURCE_DIR=_pages/people
+PEOPLE_SOURCE_DIR=_pages/mentor
 BIB_BUILD_SCRIPT=bin/build_bibliography.rb
 REPOSITORIES_PAGE_SCRIPT=bin/generate_repositories_page.rb
 GITHUB_METADATA_SCRIPT=bin/fetch_github_metadata.rb
 GALLERY_PAGE_SCRIPT=bin/generate_gallery_page.rb
-PEOPLE_PAGE_SCRIPT=bin/generate_people_page.rb
+PEOPLE_PAGE_SCRIPT=bin/generate_mentor_page.rb
 RESUME_JSON_SCRIPT=bin/generate_resume_json.rb
 CV_LATEX_SCRIPT=bin/generate_cv_latex.rb
 
@@ -90,13 +90,13 @@ while true; do
       echo "Change detected in $GALLERY_SOURCE_DIR, regenerating gallery.md"
       generate_gallery_page
     elif [[ "$changed_path" == "$PEOPLE_SOURCE_DIR/"* ]]; then
-      echo "Change detected in $PEOPLE_SOURCE_DIR, regenerating people.md"
+      echo "Change detected in $PEOPLE_SOURCE_DIR, regenerating mentor.md"
       generate_people_page
     elif [ "$changed_path" = "$RESUME_TEMPLATE_FILE" ]; then
       echo "Change detected in $RESUME_TEMPLATE_FILE, regenerating resume.json"
       generate_resume_json
     else
-      echo "Change detected in bibliography sources, rebuilding _papers.bib, repositories.md, gallery.md, people.md, resume.json and cv latex"
+      echo "Change detected in bibliography sources, rebuilding _papers.bib, repositories.md, gallery.md, mentor.md, resume.json and cv latex"
       build_bibliography
       generate_repositories_page
       fetch_github_metadata
