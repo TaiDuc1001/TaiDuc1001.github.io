@@ -84,8 +84,30 @@ layout: default
     {% if site.newsletter.enabled and site.footer_fixed %}
       {% include scripts/newsletter.liquid center=true %}
     {% endif %}
-    <div style="width: 150px; margin: 0 auto">
+    <div id="visitor-globe" style="width: 150px; margin: 0 auto">
       <script type="text/javascript" id="mmvst_globe" src="//mapmyvisitors.com/globe.js?d=itw9YncW-Oar2rAAA01U-0dZo42QnV9u11-7Plo2jek"></script>
+      <script>
+        (function () {
+          var targetUrl = 'https://mapmyvisitors.com/web/1c9s6';
+          function patchLink() {
+            var a = document.getElementById('mmvst_a');
+            if (!a) return false;
+            a.href = targetUrl;
+            a.target = '_blank';
+            a.rel = 'noopener noreferrer';
+            return true;
+          }
+          if (!patchLink()) {
+            var container = document.getElementById('visitor-globe');
+            if (container && window.MutationObserver) {
+              var observer = new MutationObserver(function () {
+                if (patchLink()) observer.disconnect();
+              });
+              observer.observe(container, { childList: true, subtree: true });
+            }
+          }
+        })();
+      </script>
     </div>
   </article>
 </div>
