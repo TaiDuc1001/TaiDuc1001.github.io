@@ -56,6 +56,14 @@
   ],
   "publications": [
     {
+      "citationKey": "Nguyen2703:HERO-TWAL",
+      "name": "HERO-TWAL: Overlapping Temporal-Window Acquisition with Cheap Mining for UAV Tracking",
+      "publisher": "First International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027)",
+      "releaseDate": "2027-03",
+      "url": "https://www.taimma-conf.org/",
+      "booktitle_url": "https://www.taimma-conf.org/"
+    },
+    {
       "citationKey": "Phan2611:BandConformer",
       "name": "BandConformer: Multi-Band Tokenization with Contrastive Regularization for EEG Decoding",
       "publisher": "1st EAI FPT International Conference on Intelligent Systems and Advanced Technologies (EAI FISAT 2026)",

@@ -1,0 +1,15 @@
+@INPROCEEDINGS{Nguyen2703:HERO-TWAL,
+  AUTHOR={Tri Minh Nguyen and Phuc Le-Gia and Duc Tai Phan and Lam Phuong Nguyen and Tri Minh Pham},
+  TITLE={{HERO-TWAL:} Overlapping Temporal-Window Acquisition with Cheap Mining for {UAV} Tracking},
+  BOOKTITLE={First International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027)},
+  booktitle_url={https://www.taimma-conf.org/},
+  ADDRESS={Kyoto, Japan},
+  DAYS=16,
+  MONTH=mar,
+  YEAR=2027,
+  abbr={TAIMMA'27},
+  preview={HERO-TWAL.png},
+  KEYWORDS={Active learning, Single-object tracking, UAV tracking, Selection optimization},
+  bibtex_show={true},
+  ABSTRACT={Single-object tracking from unmanned aerial vehicles (UAVs) must remain reliable during brief events such as abrupt motion, scale change, occlusion, and target loss. Studying these events requires dense box labels, yet full-video annotation also reveals redundant context. Active learning (AL) can reduce this burden, but video-level queries cannot localize short failures, and overlapping queries make window counts unreliable proxies for label volume. HERO-TWAL acquires overlapping temporal windows and counts the union of their distinct frames. Cheap Mining reduces the candidate pool to a bounded shortlist before expensive tracker rollouts. The selector then ranks windows using trace-based difficulty, condition coverage, state diversity, and soft redundancy control. Experiments use ToMP50 with an acquisition pool drawn from the GOT-10k and LaSOT training splits; UAV123, UAVDT-SOT, and DTB70 are held out for evaluation. At a cumulative window budget of 12.50\%, the mean Macro AUC (area under the success curve, averaged across the three benchmarks) is 60.89\% over three independent seeds, with 20.41\% unique-frame exposure. Across R1--R4, Cheap Mining avoids an average of 89.32\% of the tracker rollouts required by exhaustive scoring. Future work will investigate matched annotation budgets and local queries for practical UAV monitoring and inspection.}
+}
