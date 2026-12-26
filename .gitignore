@@ -13,3 +13,4 @@ vendor
 .idea
 assets/pdf/cv.pdf
 assets/latex/cv.tex
+.agents/
