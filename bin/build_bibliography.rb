@@ -16,14 +16,9 @@ FileUtils.mkdir_p(File.dirname(output_file))
 
 generated = []
 generated << "% This file is generated automatically. Do not edit directly."
-generated << "% Source directory: #{source_dir}"
 generated << ''
 
 source_files.each do |source_file|
-  generated << '% -----------------------------------------------------------------------------'
-  generated << "% Source: #{source_file}"
-  generated << '% -----------------------------------------------------------------------------'
-  generated << ''
   generated << File.read(source_file).strip
   generated << ''
 end
