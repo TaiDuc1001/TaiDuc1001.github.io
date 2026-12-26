@@ -21,7 +21,7 @@ jobs:
         env:
           BUNDLE_LOCKFILE_CHECKSUMS: "false"
         with:
-          ruby-version: ruby
+          ruby-version: "4.0"
           bundler-cache: false
       - name: Build
         env:
