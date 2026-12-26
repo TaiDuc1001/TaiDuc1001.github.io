@@ -10,7 +10,7 @@
   {% assign repo_url = 'https://github.com/' | append: include.repository %}
 {% endif %}
 
-<div class="repo repo--repo p-2">
+<div class="repo repo--repo p-2" data-owner="{{ repo_owner | downcase }}">
   <a
     class="repo-card repo-card--repo{% if repo_owner_normalized == github_username_normalized or repo_owner_normalized == 'aita-lab' %} repo-card--self{% endif %}"
     href="{{ repo_url }}"
