@@ -2,7 +2,6 @@
 
 require 'json'
 require 'net/http'
-require 'time'
 require 'uri'
 
 repositories_page = ARGV[0] || '_pages/repositories.md'
@@ -99,7 +98,6 @@ repos = repositories.map do |full_name|
 end
 
 generated = {
-  'generated_at' => Time.now.utc.iso8601,
   'users' => users,
   'repositories' => repos
 }
