@@ -3,7 +3,7 @@ services:
     image: amirpourmand/al-folio:latest
     build: .
     ports:
-      - 8081:8080
+      - 4321:4321
       - 35729:35729
     volumes:
       - .:/srv/jekyll

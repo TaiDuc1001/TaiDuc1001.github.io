@@ -43,7 +43,7 @@ COPY bin/install_tectonic.sh /tmp/install_tectonic.sh
 RUN sed -i 's/\r$//' /tmp/install_tectonic.sh && chmod +x /tmp/install_tectonic.sh && /tmp/install_tectonic.sh
 COPY bin/preload_latex_packages.sh /tmp/preload_latex_packages.sh
 RUN sed -i 's/\r$//' /tmp/preload_latex_packages.sh && chmod +x /tmp/preload_latex_packages.sh && /tmp/preload_latex_packages.sh
-EXPOSE 8080
+EXPOSE 4321
 
 
 CMD ["/tmp/entry_point.sh"]
