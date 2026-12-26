@@ -263,22 +263,33 @@
     </div>
     {% if site.enable_publication_badges %}
       {% assign entry_has_altmetric_badge = false %}
-      {% if entry.altmetric and entry.altmetric != 'false' %}
+      {% if site.enable_publication_badges.altmetric and entry.altmetric and entry.altmetric != 'false' %}
         {% assign entry_has_altmetric_badge = true %}
       {% endif %}
 
       {% assign entry_has_dimensions_badge = false %}
-      {% if entry.dimensions and entry.dimensions != 'false' %}
+      {% if site.enable_publication_badges.dimensions and entry.dimensions and entry.dimensions != 'false' %}
         {% assign entry_has_dimensions_badge = true %}
       {% endif %}
 
       {% assign entry_has_google_scholar_badge = false %}
-      {% if entry.google_scholar_id %}
-        {% assign entry_has_google_scholar_badge = true %}
+      {% assign scholar_count = '' %}
+      {% if site.enable_publication_badges.google_scholar and entry.google_scholar_id %}
+        {% capture scholar_count %}{% google_scholar_citations site.scholar_userid entry.google_scholar_id %}{% endcapture %}
+        {% assign scholar_count = scholar_count | strip %}
+        {% if scholar_count != '' and scholar_count != '0' and scholar_count != 'N/A' %}
+          {% assign entry_has_google_scholar_badge = true %}
+        {% endif %}
       {% endif %}
-      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge %}
+
+      {% assign entry_has_scimago_badge = false %}
+      {% if site.enable_publication_badges.scimago and entry.scimago_id %}
+        {% assign entry_has_scimago_badge = true %}
+      {% endif %}
+
+      {% if entry_has_altmetric_badge or entry_has_dimensions_badge or entry_has_google_scholar_badge or entry_has_scimago_badge %}
         <div class="badges">
-          {% if site.enable_publication_badges.altmetric and entry_has_altmetric_badge %}
+          {% if entry_has_altmetric_badge %}
             <span
               class="altmetric-embed"
               data-hide-no-mentions="true"
@@ -300,7 +311,7 @@
               {% endif %}
             ></span>
           {% endif %}
-          {% if site.enable_publication_badges.dimensions and entry_has_dimensions_badge %}
+          {% if entry_has_dimensions_badge %}
             <span
               class="__dimensions_badge_embed__"
               {% if entry.dimensions != blank and entry.dimensions != 'true' %}
@@ -310,22 +321,38 @@
               {% else %}
                 data-pmid="{{ entry.pmid }}"
               {% endif %}
-              data-hide-zero-citations="true"
               data-style="small_rectangle"
               data-legend="hover-right"
-              style="margin-bottom: 3px;"
             ></span>
           {% endif %}
-          {% if site.enable_publication_badges.google_scholar and entry_has_google_scholar_badge %}
+          {% if entry_has_google_scholar_badge %}
             <a
               href="https://scholar.google.com/citations?view_op=view_citation&hl=en&user={{ site.scholar_userid }}&citation_for_view={{ site.scholar_userid }}:{{ entry.google_scholar_id }}"
               aria-label="Google Scholar link"
               role="button"
             >
               <img
-                src="https://img.shields.io/badge/scholar-{% google_scholar_citations site.scholar_userid entry.google_scholar_id %}-4285F4?logo=googlescholar&labelColor=beige"
-                alt="{% google_scholar_citations site.scholar_userid entry.google_scholar_id %} Google Scholar citations"
+                src="https://img.shields.io/badge/scholar-{{ scholar_count }}-4285F4?logo=googlescholar&labelColor=beige"
+                alt="{{ scholar_count }} Google Scholar citations"
               >
+            </a>
+          {% endif %}
+          {% if entry_has_scimago_badge %}
+            <a
+              class="scimago-pill"
+              href="https://www.scimagojr.com/journalsearch.php?q={{ entry.scimago_id }}&amp;tip=sid&amp;clean=0"
+              aria-label="SCImago Journal &amp; Country Rank"
+              role="button"
+            >
+              <span class="scimago-pill__label">
+                <svg class="scimago-pill__icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <rect x="2" y="8" width="3" height="6" rx="0.5" fill="currentColor" />
+                  <rect x="6.5" y="4" width="3" height="10" rx="0.5" fill="currentColor" />
+                  <rect x="11" y="2" width="3" height="12" rx="0.5" fill="currentColor" />
+                </svg>
+                SCImago
+              </span>
+              <span class="scimago-pill__value">{{ entry.scimago_rank | default: 'Rank' }}</span>
             </a>
           {% endif %}
         </div>

@@ -989,16 +989,72 @@ footer.sticky-bottom {
       }
 
       .badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
         padding-bottom: 0.5rem;
+
+        > span:empty {
+          display: none;
+        }
+
         span {
-          display: inline-block;
+          display: inline-flex;
+          align-items: center;
           color: $black-color;
           height: 100%;
-          padding-right: 0.5rem;
+          padding-right: 0;
           vertical-align: middle;
 
           &:hover {
             text-decoration: underline;
+          }
+        }
+
+        .scimago-pill {
+          display: inline-flex;
+          align-items: stretch;
+          height: 20px;
+          border-radius: 3px;
+          overflow: hidden;
+          font-family: Verdana, Geneva, DejaVu Sans, sans-serif;
+          font-size: 11px;
+          font-weight: 500;
+          line-height: 20px;
+          text-decoration: none;
+          vertical-align: middle;
+          box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 -1px 0 rgba(0, 0, 0, 0.15);
+
+          &:hover {
+            text-decoration: none;
+            filter: brightness(1.1);
+          }
+
+          .scimago-pill__icon {
+            width: 11px;
+            height: 11px;
+            margin-right: 4px;
+            flex-shrink: 0;
+          }
+
+          .scimago-pill__label {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(180deg, #5f5f5f, #4c4c4c);
+            color: #fff;
+            padding: 0 6px;
+            text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
+          }
+
+          .scimago-pill__value {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(180deg, #7a1212, #600000);
+            color: #fff;
+            font-weight: 600;
+            padding: 0 7px;
+            text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
           }
         }
       }

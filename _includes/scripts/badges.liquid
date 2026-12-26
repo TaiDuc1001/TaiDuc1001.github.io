@@ -3,4 +3,36 @@
 {% endif %}
 {% if site.enable_publication_badges.dimensions %}
   <script async src="https://badge.dimensions.ai/badge.js"></script>
+  <script>
+    (function () {
+      function replaceUnknownDimensionsScores(root) {
+        if (!root || !root.querySelectorAll) return;
+        root.querySelectorAll('.__dimensions_badge_embed__ .__db_score, .__dimensions_badge_embed__ .__dimensions_Badge_stat_count').forEach(function (el) {
+          if (el.textContent && el.textContent.trim() === '?') {
+            el.textContent = '0';
+          }
+        });
+      }
+
+      function initObserver() {
+        replaceUnknownDimensionsScores(document);
+        var target = document.querySelector('.publications') || document.body;
+        if (!target || typeof MutationObserver === 'undefined') return;
+        var observer = new MutationObserver(function (mutations) {
+          mutations.forEach(function (m) {
+            m.addedNodes.forEach(function (node) {
+              if (node.nodeType === 1) replaceUnknownDimensionsScores(node);
+            });
+          });
+        });
+        observer.observe(target, { childList: true, subtree: true });
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', initObserver);
+      } else {
+        initObserver();
+      }
+    })();
+  </script>
 {% endif %}
