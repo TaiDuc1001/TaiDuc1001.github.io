@@ -940,10 +940,12 @@ footer.sticky-bottom {
         }
 
         a {
-          border-bottom: 1px dashed var(--global-theme-color);
+          color: var(--global-text-color);
+          border-bottom: 1px dashed var(--global-text-color-light);
 
           &:hover {
-            border-bottom-style: solid;
+            color: var(--global-theme-color);
+            border-bottom: 1px solid var(--global-theme-color);
             text-decoration: none;
           }
         }
